@@ -1,0 +1,5 @@
+node_modules/
+dist/
+source/
+__pycache__/
+web/public/data/
